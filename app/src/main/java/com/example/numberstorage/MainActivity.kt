@@ -30,6 +30,8 @@ class MainActivity : AppCompatActivity() {
             val number =numberInput.text.toString().toInt()
             numbers[counter] = number
             counter++
+             numberInput.text.clear()
+             numbersOutput.text = "Number saved"
 
         } else {
             numbersOutput.text = "The array is full!"
